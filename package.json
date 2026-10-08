@@ -1,0 +1,13 @@
+{
+  "name": "dokon-tizimi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Do'kon boshqaruvi: ombor, kassa, buyurtmalar, sayt va admin panel",
+  "scripts": {
+    "start": "node server.js",
+    "reset-admin": "node reset-admin.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=22.5" }
+}

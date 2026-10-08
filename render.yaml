@@ -1,0 +1,13 @@
+# Render.com uchun sozlama (Blueprint). Bepul tarifda ma'lumotlar vaqtinchalik: demo uchun yetarli.
+services:
+  - type: web
+    name: dokon-tizimi
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: NODE_VERSION
+        value: 22
